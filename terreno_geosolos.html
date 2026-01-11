@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de vistoria do terreno</title>
+</head>
+<body>
+    <h1>Formulário de vistoria do terreno</h1>
+
+    <form
+        action="https://script.google.com/macros/s/AKfycbyYOILpsd3Od2uOCh108HCxziyYOPphdiaGLh6r8Zd-ml0Av646J9y7Djoh-oJvvWw8/exec"
+        method="POST"
+        id="formTerrenoPr1"
+        target="_blank"
+        >
+        <fieldset>
+            <legend>1. IDENTIFICAÇÃO DO IMÓVEL</legend>
+
+            <label for="numero-identificacao">1.1 Número de Identificação:</label>
+            <input type="text" id="numero-identificacao" name="numeroIdentificacao" required><br><br>
+
+            <label for="posicao-composicao">1.2 Posição na composição/nº de imóveis na composição:</label>
+            <input type="text" id="posicao-composicao" name="posicaoComposicao"><br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>2. CARACTERÍSTICAS GERAIS DO TERRENO</legend>
+            <fieldset>
+                <legend>2.1 Zoneamento:</legend>
+                <input type="radio" id="residencial" name="zonamento" value="Residencial" required>
+                <label for="residencial">Residencial</label>
+                <input type="radio" id="comercial" name="zonamento" value="Comercial" required>
+                <label for="comercial">Comercial</label>
+                <input type="radio" id="industrial" name="zonamento" value="Industrial" required>
+                <label for="industrial">Industrial</label>
+                <input type="radio" id="rural" name="zonamento" value="Rural" required>
+                <label for="rural">Rural</label>
+                <input type="radio" id="mista" name="zonamento" value="Mista" required>
+                <label for="mista">Mista: Residencial/Comercial</label><br>
+            </fieldset>
+            
+            <fieldset>
+                <legend>2.2 Topografia:</legend>
+                <label for="topografia"></label>
+                <input type="radio" id="plano" name="topografia" value="Plano" required>
+                <label for="plano">Plano</label>
+                <input type="radio" id="aclive" name="topografia" value="Aclive" required>
+                <label for="aclive">Aclive</label>
+                <input type="radio" id="declive" name="topografia" value="Declive" required>
+                <label for="declive">Declive</label>
+                <input type="radio" id="irregular" name="topografia" value="Irregular" required>
+                <label for="irregular">Irregular</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2.3 Formato:</legend>
+                <input type="radio" id="retangular" name="formato" value="Retangular" required>
+                <label for="retangular">Retangular</label>
+                <input type="radio" id="triangular" name="formato" value="Triangular" required>
+                <label for="triangular">Triangular</label>
+                <input type="radio" id="trap" name="formato" value="Trapezoidal" required>
+                <label for="trap">Trapezoidal</label>
+                <input type="radio" id="irregular-formato" name="formato" value="Irregular" required>
+                <label for="irregular-formato">Irregular</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2.4 Situação:</legend>
+                <input type="radio" id="uma-frente" name="situacao" value="Uma Frente" required>
+                <label for="uma-frente">Uma Frente</label>
+                <input type="radio" id="duas-frentes" name="situacao" value="Duas Frentes" required>
+                <label for="duas-frentes">Duas Frentes</label>
+                <input type="radio" id="esquina" name="situacao" value="Esquina" required>
+                <label for="esquina">Esquina</label>
+                <input type="radio" id="encavado" name="situacao" value="Encravado" required>
+                <label for="encavado">Encravado</label>
+                <input type="radio" id="isolado" name="situacao" value="Isolado" required>
+                <label for="isolado">Isolado</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2.5 Vegetação (no Imóvel):</legend>
+                <input type="radio" id="arbustos" name="vegetacao" value="Arbustos" required>
+                <label for="arbustos">Arbustos</label>
+                <input type="radio" id="arvores" name="vegetacao" value="Árvores" required>
+                <label for="arvores">Árvores</label>
+                <input type="radio" id="gramado" name="vegetacao" value="Gramado" required>
+                <label for="gramado">Gramado</label>
+                <input type="radio" id="jardim-pomar" name="vegetacao" value="Jardim Pomar" required>
+                <label for="jardim-pomar">Jardim Pomar</label>
+                <input type="radio" id="mato" name="vegetacao" value="Mato" required>
+                <label for="mato">Mato</label>
+                <input type="radio" id="inexistente" name="vegetacao" value="Inexistente" required>
+                <label for="inexistente">Inexistente</label>
+                <input type="radio" id="pasto" name="vegetacao" value="Pasto" required>
+                <label for="pasto">Pasto</label>
+                <input type="radio" id="agricultura" name="vegetacao" value="Agricultura" required>
+                <label for="agricultura">Agricultura</label>
+                <input type="radio" id="outros-vegetacao" name="vegetacao" value="Outros" required>
+                <label for="outros-vegetacao">Outros</label>
+            </fieldset>
+
+            <fieldset>
+                <legend>2.6 Superfície:</legend>
+                <input type="radio" id="inundavel" name="superficie" value="Inundável" required>
+                <label for="inundavel">Inundável</label>
+                <input type="radio" id="firme" name="superficie" value="Firme" required>
+                <label for="firme">Firme</label>
+                <input type="radio" id="brejoso" name="superficie" value="Brejoso" required>
+                <label for="brejoso">Brejoso</label>
+                <input type="radio" id="alagadico" name="superficie" value="Alagadiço" required>
+                <label for="alagadico">Alagadiço</label>
+                <input type="radio" id="arenoso" name="superficie" value="Arenoso" required>
+                <label for="arenoso">Arenoso</label>
+                <input type="radio" id="somente-terreno" name="superficie" value="Somente o terreno" required>
+                <label for="somente-terreno">Somente o terreno</label>
+                <input type="radio" id="totalmente-ocupado" name="superficie" value="Totalmente ocupado pela construção" required>
+                <label for="totalmente-ocupado">Totalmente ocupado pela construção</label>
+                <input type="radio" id="parcialmente-ocupado" name="superficie" value="Parcialmente ocupado pela construção" required>
+                <label for="parcialmente-ocupado">Parcialmente ocupado pela construção</label>
+                <input type="radio" id="outros-superficie" name="superficie" value="Outros" required>
+                <label for="outros-superficie">Outros</label>
+            </fieldset>
+        
+            <fieldset>
+                <legend>2.7 Descrição do Ponto de Referência</legend>
+                <textarea name="descricaopontoreferencia" id="descricaopontoreferencia" rows="4" cols=70></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>2.8 Limites/Confrontantes</legend>
+                <table class="tabela-terreno">
+                    <thead>
+                        <tr>
+                        <th>2.8.1 Posição Relativa</th>
+                        <th>2.8.2 Metragem (m²)</th>
+                        <th>2.8.3 Identificação</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                        <td><input type="text" name="posicao1" placeholder="FRENTE"></td>
+                        <td><input type="text" name="metragem1"></td>
+                        <td><input type="text" name="identificacao1"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao2" placeholder="FUNDOS"></td>
+                        <td><input type="text" name="metragem2"></td>
+                        <td><input type="text" name="identificacao2"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao3" placeholder="LADO DIREITO"></td>
+                        <td><input type="text" name="metragem3"></td>
+                        <td><input type="text" name="identificacao3"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao4" placeholder="LADO ESQUERDO"></td>
+                        <td><input type="text" name="metragem4"></td>
+                        <td><input type="text" name="identificacao4"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao5" placeholder="LADO X"></td>
+                        <td><input type="text" name="metragem5"></td>
+                        <td><input type="text" name="identificacao5"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao6" placeholder="LADO X"></td>
+                        <td><input type="text" name="metragem6"></td>
+                        <td><input type="text" name="identificacao6"></td>
+                        </tr>
+
+                        <tr>
+                        <td><input type="text" name="posicao7" placeholder="LADO X"></td>
+                        <td><input type="text" name="metragem7"></td>
+                        <td><input type="text" name="identificacao7"></td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </fieldset>
+
+            <fieldset>
+                <legend>2.8.4 Observações sobre as confrontações (cercas, muros, grades, etc)</legend>
+                <textarea name="observacoes" id="observacoes" rows="4" cols=70></textarea>
+            </fieldset>
+
+        </fieldset>
+
+        <fieldset>
+            <legend>3. TERRENO RESULTANTE DA COMPOSIÇÃO</legend>
+            <fieldset>
+                <legend>3.1 Descrição do Terreno ou Descrição do Terreno Resultante da Composição</legend>
+                <textarea name="descricaoterreno" id="descricaoterreno" rows="4" cols=70></textarea>
+            </fieldset>
+
+            <fieldset>
+                <legend>Localização</legend>
+                <label for="pontoAGPS">3.2 Localização GPS (ponto A)</label>
+                <input type="text" name="pontoAGPS" value="E =  301.078,655m  N = 9.205.039,546m" id="pontoAGPS" size="34" required>
+                <label for="pontoBGPS">3.2 Localização GPS (ponto B)</label>
+                <input type="text" name="pontoBGPS" value="E =  301.078,655m  N = 9.205.039,546m" id="pontoBGPS" size="34" required><br><br>
+                <label for="areatotal">3.4 Área Total (m²)</label>
+                <input type="text" name="areatotal" value="14.204,10 m²" id="areatotal" required>
+            </fieldset>
+
+            <fieldset>
+                <legend>5. OBSERVAÇÕES/PENDÊNCIAS</legend>
+                <textarea name="pendencias" id="pendencias" rows="4" cols=70></textarea>
+            </fieldset>
+
+        </fieldset><br>
+
+        <button  type="submit">Gerar relatório</button>
+    </form>
+    
+    <script src="./gerar_relatorio.js"></script>
+    <!-- <script src="https://unpkg.com/pdf-lib/dist/pdf-lib.min.js"></script>
+    <script src="./gerar_relatorio_terreno_pr1.js"></script> -->
+
+</body>
+</html>
